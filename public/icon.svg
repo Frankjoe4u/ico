@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="114" fill="#0f0f10"/>
+  <rect width="512" height="512" rx="114" fill="none" stroke="#b8ff3c" stroke-width="4" opacity="0.15"/>
+
+  <!-- Decorative corner dots -->
+  <circle cx="80" cy="80" r="7" fill="#b8ff3c" opacity="0.15"/>
+  <circle cx="432" cy="432" r="7" fill="#b8ff3c" opacity="0.15"/>
+  <circle cx="432" cy="80" r="7" fill="#b8ff3c" opacity="0.15"/>
+
+  <!-- P -->
+  <rect x="80" y="148" width="46" height="216" rx="10" fill="#b8ff3c"/>
+  <rect x="80" y="148" width="130" height="46" rx="10" fill="#b8ff3c"/>
+  <rect x="164" y="148" width="46" height="122" rx="10" fill="#b8ff3c"/>
+  <rect x="80" y="224" width="130" height="46" rx="10" fill="#b8ff3c"/>
+
+  <!-- X -->
+  <rect x="256" y="136" width="40" height="240" rx="10" fill="white" opacity="0.92" transform="rotate(44 276 256)"/>
+  <rect x="256" y="136" width="40" height="240" rx="10" fill="white" opacity="0.92" transform="rotate(-44 276 256)"/>
+
+  <!-- L -->
+  <rect x="360" y="148" width="46" height="216" rx="10" fill="#b8ff3c"/>
+  <rect x="360" y="318" width="116" height="46" rx="10" fill="#b8ff3c"/>
+
+  <!-- Accent dot top-right of L -->
+  <circle cx="450" cy="124" r="20" fill="#b8ff3c"/>
+</svg>
